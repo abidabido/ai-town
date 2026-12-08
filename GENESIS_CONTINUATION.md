@@ -121,3 +121,37 @@ Wire the chamber in only behind an explicit opt-in that `advanceLiving` ignores 
 5. Still do not deploy.
 
 Until that wire lands, the village's behavior is exactly the food-ecosystem build.
+
+## 9. Reconciliation — 8 December 2026, second session
+
+The food-ecosystem branch is not the newest civilization.
+
+- `abidabido/ai-town` contains the public-line experiment branches. Its newest experiment tip before this session was `e5aa6de` on `genesis/forbidden-horizon-20261208`. `main` remains the 2025 AI Town line.
+- The larger society is in the private repository `abidabido/genesis-private`. Its default branch is `genesis/creative-economy`. The newest pushed tip found here is `genesis/loop-verification` at `eaef426019305be3baabf0ae52eb20095a33c593` (2026-12-03, "Preserve optional fields in phone immutability verification"). Nearby December tips include `genesis/loop`, `genesis/loop-rollback`, `genesis/verified-live-awakening`, and `genesis/live-rollback-compatible`.
+- No Codespaces were listed for this account. `redesigned-dollop` was not opened. The hosted database was not queried.
+- Source notes in that private repository mention earlier live populations of 13, 14, 18, 19 and 20 residents and hosting versions in the 20s and 30s, including a v34 recovery commit. This session did not find "version 41", 21 residents, or 297,900 historical records in pushed source. Those figures, if current, exist only in the hosted save. They were not copied and not overwritten.
+- Nothing in this session was committed to `genesis-private`, deployed, or applied to a live world.
+
+## 10. Unknown-unknown milestone
+
+Branch remains `genesis/forbidden-horizon-20261208`. New files only:
+
+- `data/genesisUnknown.ts`
+- `scripts/verify-genesis-unknown.cjs`
+
+`node scripts/verify-genesis-unknown.cjs` passed. `node scripts/verify-genesis-horizon.cjs` passed again. Strict typecheck of both modules passed. Village time still does not call either module.
+
+What the new study does, and what the tests showed:
+
+- A mind starts with one expression, `prev`. `in`, sums and products are admitted only after residuals depend on the input. On a hidden `prev + input` process the learned expression was `add(prev,in)`. After bench-year 40 the process became `prev + input * input`. Minds allowed to reopen learned `add(prev,mul(in,in))` and returned to zero error. Minds with reopening disabled kept the old expression and stayed worse. A foreign step, `prev + (input xor 1)`, never fit. That failure is the ceiling: the composer only builds `+` and `*` from `prev` and `input`.
+- The question id stays on the mind while shelved and is marked resumed when the old expression breaks. A keeper who only ever applies input 0 does not invent and does not spend invention attempts. A control with the same inputs but no composer stays on `prev` and has higher error.
+- Coined symbols differ between minds. A listener adopts a speaker's symbol only when every example fits one predictive behavior. Rotated examples do not. One thin example that two different expressions both fit stays unresolved.
+- Two distorted oral expressions are rejected against an intact archive. One expression that fits the archive, including an archive with half the rows removed, is selected. A distorted teaching copies a wrong extra term and is not treated as the parent's expression.
+- Populations told the bench was constructed, told nothing, or told that some marks had an unrecorded origin reached the same error. The briefing did not improve prediction and did not create an escape goal. The uninformed population's own statement stayed empty.
+- A second numeric mark appears only when the seed is not divisible by 5, the input is 3, and the tick is a multiple of 17. Silent seeds record no mark and cannot cross. A mind that has seen the input-3 mark can match that symbol and cannot authorize a different one.
+- Nyx is an append-only list of novel hypotheses, coined terms, shelved and reopened questions, and unexplained signals. It has no intervention method. Events are tagged programmed, learned, or novel. None in this run were stochastic. The list is capped.
+
+Checkpoints recorded at bench-years 1, 5, 10, 25, 50, 100, 250, 500 and 1000. A bench-year is 24 decisions, not a village year.
+
+Still not done: no village hook, no edit to founding identity text, no universities, no map, no paid model, no deploy, no claim that a fitting expression is subjective experience.
+
