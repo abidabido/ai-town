@@ -155,3 +155,32 @@ Checkpoints recorded at bench-years 1, 5, 10, 25, 50, 100, 250, 500 and 1000. A 
 
 Still not done: no village hook, no edit to founding identity text, no universities, no map, no paid model, no deploy, no claim that a fitting expression is subjective experience.
 
+## 11. Invention milestone — 8 December 2026
+
+Read-only inspection of `abidabido/genesis-private` tip `eaef426` on `genesis/loop-verification`. The hosted save was not opened. Nothing was deployed or written to that repository.
+
+The living world already has separate pilots that this bench must not overwrite:
+
+- `life.cognition` version 1 stores meeting decisions for at most two existing adults.
+- `life.memory` stores actor-only diaries.
+- `life.people[id].journal.pages` is the additive page shape a later hook could use.
+
+`data/genesisThoughtBridge.ts` can format a bench note as that page and can refuse to turn an imagined note into a belief key. `wired` is false.
+
+New study: `data/genesisInvention.ts`. `node scripts/verify-genesis-invention.cjs` passed. The horizon and unknown suites passed again. Strict typecheck passed.
+
+Verified on this run:
+
+- Training rows came from a hidden `previous + (input bit-flipped with 1)` process. The learner has no bit-flip primitive. It built a case procedure from supplied comparison and conditional nodes. That procedure predicted unseen previous values and refused input 4. Eight `+`/`*` candidates, the previous ceiling, matched none of the training rows. Turning off either comparison or conditional left no procedure. The case table does not extend itself to inputs it never sorted.
+- One conflicting sample: a high-skepticism rule withheld that class; a latest-sample rule published it, missed the holdout, and then raised skepticism from 10 to 22. The two reasons differed.
+- After two identical delayed costs, internal simulation chose to keep rather than draw. Score -9 against a reflex score of -29. One contradictory delay produced no imagined steps, and that run scored the same as the reflex.
+- Instrument parts were tried in a fixed order that did not start with the working pair. A high-risk mind kept `coil+thread` and matched the later bell on the holdout. A low-risk mind stopped after the first pair and kept nothing. Curiosity 0 tried nothing.
+- A recursive period check found a repeating field of length 3 inside a cap of 4 and returned no period when the repeat was longer than the cap.
+- Two minds with different input ranges missed the other's cases. The merged table covered 0–3. A five-member rival with a corrupted case scored below a one-member accurate table. Credibility ignored membership.
+- An oral copy lost the deepest case. The archive copy kept it. The same behavior coined two symbols. A packet with that behavior translated; a different residual law was marked incompatible; a self-contradictory packet was noise; a closed channel stayed silent.
+- Rows whose residual changed with an unseen tick produced no tool. Four inputs stayed in conflict.
+- Nyx records carried parent ids. The report counted programmed, composed, and unexplained events and has no guidance flag.
+
+Still unbridged: no call from village time, no edit to founding citizens, no institutions inside the living town, no claim that a case table is subjective experience.
+
+
